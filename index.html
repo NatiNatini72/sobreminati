@@ -1,0 +1,291 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Natividad | Mi portafolio</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Iconos de Bootstrap -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.9.1/font/bootstrap-icons.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+    <!-- BARRA DE NAVEGACION -->
+    <nav class="navbar navbar-expand-md navbar-light">
+        <div class="container">
+
+            <a class="navbar-brand" href="#inicio">
+                <i class="bi bi-code-slash"></i>
+                Natividad
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#inicio">Inicio</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#sobre-mi">Sobre mí</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#experiencia">Conocimientos</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#proyectos">Proyectos</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contacto">Contacto</a>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- PRESENTACION -->
+    <section id="inicio" class="hero">
+
+        <div class="hero-principal">
+
+            <img class="hero-imagen-desarrollador rounded-circle"
+                src="imagenes/perfil.jpg"
+                alt="Fotografía de Natividad">
+
+            <h1>Hola, soy Natividad Gutiérrez Jaco</h1>
+
+            <h2>Estudiante de Desarrollo de Sistemas de la Información</h2>
+
+            <p>IESTP José Pardo | Segundo ciclo</p>
+
+            <button id="botonBienvenida" class="btn boton-personalizado">
+                ¡Bienvenido a mi portafolio!
+            </button>
+
+            <p id="mensaje"></p>
+
+        </div>
+
+        <div class="iconos-tecnologia">
+            <i class="bi bi-code-square"></i>
+            <i class="bi bi-laptop"></i>
+            <i class="bi bi-database"></i>
+        </div>
+
+    </section>
+
+    <!-- SOBRE MI -->
+    <section id="sobre-mi" class="sobre-mi seccion-oscura">
+
+        <div class="contenedor">
+
+            <h2 class="seccion-titulo">Conoce un poco sobre mí</h2>
+
+            <p class="seccion-texto">
+                Soy microbióloga de profesión y actualmente estudio
+                Desarrollo de Sistemas de la Información en el
+                Instituto de Educación Superior Tecnológico Público
+                José Pardo.
+            </p>
+
+            <p class="seccion-texto">
+                Me interesa integrar la ciencia y la tecnología,
+                especialmente la programación, las bases de datos
+                y el análisis de información, para desarrollar
+                soluciones innovadoras en diferentes áreas.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- CONOCIMIENTOS -->
+    <section id="experiencia" class="experiencia seccion-clara">
+
+        <h2 class="seccion-titulo">Mis conocimientos</h2>
+
+        <div class="container text-center">
+
+            <div class="row">
+
+                <!-- DESARROLLO WEB -->
+                <div class="columna col-12 col-md-4">
+
+                    <i class="bi bi-laptop"></i>
+
+                    <h3>Desarrollo Web</h3>
+
+                    <p>
+                        Aprendizaje de diseño y creación de
+                        páginas web dinámicas y adaptables.
+                    </p>
+
+                    <div class="badges-contenedor">
+                        <span class="badge">HTML</span>
+                        <span class="badge">CSS</span>
+                        <span class="badge">JavaScript</span>
+                        <span class="badge">Bootstrap</span>
+                    </div>
+
+                </div>
+
+                <!-- PROGRAMACION -->
+                <div class="columna col-12 col-md-4">
+
+                    <i class="bi bi-code-slash"></i>
+
+                    <h3>Programación</h3>
+
+                    <p>
+                        Desarrollo de la lógica de programación
+                        y resolución de problemas mediante código.
+                    </p>
+
+                    <div class="badges-contenedor">
+                        <span class="badge">Python</span>
+                        <span class="badge">Java</span>
+                    </div>
+
+                </div>
+
+                <!-- BASES DE DATOS -->
+                <div class="columna col-12 col-md-4">
+
+                    <i class="bi bi-database"></i>
+
+                    <h3>Bases de datos</h3>
+
+                    <p>
+                        Diseño, organización y consulta de
+                        información mediante bases de datos relacionales.
+                    </p>
+
+                    <div class="badges-contenedor">
+                        <span class="badge">SQL</span>
+                        <span class="badge">SQL Server</span>
+                        <span class="badge">PostgreSQL</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+<section id="proyectos" class="proyectos">
+
+    <h2>Mis proyectos</h2>
+    <p>Proyectos que forman parte de mi aprendizaje.</p>
+
+    <div class="container">
+        <div class="row justify-content-center">
+
+            <!-- PROYECTO 1 -->
+            <div class="col-12 col-md-4">
+                <img src="imagenes/vora.png" class="imagen-proyecto">
+                <h3>VORA.AI</h3>
+                <p>
+                    Proyecto de innovación tecnológica desarrollado
+                    en equipo para el curso de Diseño Web
+                    en el primer semestre.
+                </p>
+            </div>
+
+            <!-- PROYECTO 2 -->
+            <div class="col-12 col-md-4">
+                <img src="imagenes/postgre.jpg" class="imagen-proyecto">
+                <h3>PostgreSQL</h3>
+                <p>
+                    Exposición académica sobre bases de datos
+                    relacionales y consultas mediante PostgreSQL,
+                    realizada en el segundo semestre.
+                </p>
+            </div>
+
+            <!-- PROYECTO 3 -->
+            <div class="col-12 col-md-4">
+                <img src="imagenes/nechdata1.jpg" class="imagen-proyecto">
+                <h3>NECHDATA</h3>
+                <p>
+                    Proyecto de blockchain aplicado al seguimiento
+                    de la producción y posterior exportación del
+                    arándano. Presentado en la incubadora de
+                    empresas UNMSM 1551.
+                </p>
+            </div>
+
+        </div>
+    </div>
+
+</section>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="contacto seccion-oscura">
+
+        <h2 class="seccion-titulo">¡Conectemos!</h2>
+
+        <p>
+            Me interesa seguir aprendiendo y participar
+            en proyectos innovadores y desafiantes. Si deseas contactarme, puedes hacerlo a través del siguiente botón:
+        </p>
+
+        <button id="botonContacto" class="btn boton-personalizado">
+            <i class="bi bi-envelope"></i>
+            Contacto
+        </button>
+
+        <p id="mensajeContacto"></p>
+
+    </section>
+
+    <!-- PIE DE PAGINA -->
+    <footer>
+
+        <i class="bi bi-code-slash footer-logo"></i>
+
+        <p>
+            Ciencia, tecnología y aprendizaje continuo.
+        </p>
+
+        <p>
+            Natividad Gutiérrez Jaco
+        </p>
+
+        <p>
+            IESTP José Pardo - 2026
+        </p>
+
+    </footer>
+
+    <!-- JavaScript de Bootstrap -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Mi JavaScript -->
+    <script src="sujava.js"></script>
+
+</body>
+
+</html>
